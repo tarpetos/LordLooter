@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="简体中文" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="你搜刮了 {VICTIM_NAME} 的装备。" />
+    <string id="lordlooter_morale_loss" text="你的部队对亵渎贵族尸体的行为感到厌恶。士气下降。" />
+    <string id="lordlooter_influence_loss" text="因搜刮贵族而失去了 {INFLUENCE_AMOUNT} 影响力。" />
+    <string id="lord_looter_btn_execute" text="处决并搜刮" />
+    <string id="lord_looter_btn_execute_all" text="处决所有人并搜刮" />
+  </strings>
+</base>

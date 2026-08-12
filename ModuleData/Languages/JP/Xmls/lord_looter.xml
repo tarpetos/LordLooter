@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="日本語" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="{VICTIM_NAME}の装備を略奪した。" />
+    <string id="lordlooter_morale_loss" text="部隊は貴族の遺体に対する冒涜に嫌悪感を抱いている。士気が低下した。" />
+    <string id="lordlooter_influence_loss" text="貴族を略奪したことにより{INFLUENCE_AMOUNT}の影響力を失った。" />
+    <string id="lord_looter_btn_execute" text="処刑して略奪" />
+    <string id="lord_looter_btn_execute_all" text="全員処刑して略奪" />
+  </strings>
+</base>

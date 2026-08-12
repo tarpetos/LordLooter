@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Español (LA)" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="Has saqueado el equipamiento de {VICTIM_NAME}." />
+    <string id="lordlooter_morale_loss" text="Tu grupo está asqueado por la profanación de un cadáver noble. La moral ha disminuido." />
+    <string id="lordlooter_influence_loss" text="Has perdido {INFLUENCE_AMOUNT} de influencia por saquear a un noble." />
+    <string id="lord_looter_btn_execute" text="Ejecutar y Saquear" />
+    <string id="lord_looter_btn_execute_all" text="Ejecutar a Todos y Saquear" />
+  </strings>
+</base>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="한국어" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="{VICTIM_NAME}의 장비를 약탈했습니다." />
+    <string id="lordlooter_morale_loss" text="부대는 귀족의 시신을 훼손한 것에 혐오감을 느낍니다. 사기가 감소했습니다." />
+    <string id="lordlooter_influence_loss" text="귀족을 약탈하여 {INFLUENCE_AMOUNT}의 영향력을 잃었습니다." />
+    <string id="lord_looter_btn_execute" text="처형 및 약탈" />
+    <string id="lord_looter_btn_execute_all" text="모두 처형 및 약탈" />
+  </strings>
+</base>

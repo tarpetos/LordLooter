@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="{VICTIM_NAME} adlı kişinin ekipmanını yağmaladın." />
+    <string id="lordlooter_morale_loss" text="Birliğin, bir soylunun cesedine yapılan saygısızlıktan iğrendi. Moral düştü." />
+    <string id="lordlooter_influence_loss" text="Bir soyluyu yağmaladığın için {INFLUENCE_AMOUNT} nüfuz kaybettin." />
+    <string id="lord_looter_btn_execute" text="İdam Et ve Yağmala" />
+    <string id="lord_looter_btn_execute_all" text="Hepsini İdam Et ve Yağmala" />
+  </strings>
+</base>

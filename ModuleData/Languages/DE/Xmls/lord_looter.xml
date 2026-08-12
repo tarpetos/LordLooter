@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Deutsch" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="Ihr habt die Ausrüstung von {VICTIM_NAME} geplündert." />
+    <string id="lordlooter_morale_loss" text="Euer Trupp ist angewidert von der Schändung eines Adligen. Moral gesunken." />
+    <string id="lordlooter_influence_loss" text="Ihr habt {INFLUENCE_AMOUNT} Einfluss für das Plündern eines Adligen verloren." />
+    <string id="lord_looter_btn_execute" text="Hinrichten & Plündern" />
+    <string id="lord_looter_btn_execute_all" text="Alle hinrichten & Plündern" />
+  </strings>
+</base>

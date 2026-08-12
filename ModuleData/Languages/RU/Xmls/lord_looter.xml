@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Русский" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="Вы сняли снаряжение с {VICTIM_NAME}." />
+    <string id="lordlooter_morale_loss" text="Ваш отряд испытывает отвращение к осквернению тела дворянина. Боевой дух упал." />
+    <string id="lordlooter_influence_loss" text="Вы потеряли {INFLUENCE_AMOUNT} влияния за мародерство." />
+    <string id="lord_looter_btn_execute" text="Казнить и залутать" />
+    <string id="lord_looter_btn_execute_all" text="Казнить всех и залутать" />
+  </strings>
+</base>

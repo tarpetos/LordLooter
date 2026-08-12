@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Italiano" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="Hai saccheggiato l'equipaggiamento di {VICTIM_NAME}." />
+    <string id="lordlooter_morale_loss" text="Il tuo gruppo è disgustato dalla profanazione del cadavere di un nobile. Morale diminuito." />
+    <string id="lordlooter_influence_loss" text="Hai perso {INFLUENCE_AMOUNT} di influenza per aver saccheggiato un nobile." />
+    <string id="lord_looter_btn_execute" text="Giustizia e Saccheggia" />
+    <string id="lord_looter_btn_execute_all" text="Giustizia Tutti e Saccheggia" />
+  </strings>
+</base>

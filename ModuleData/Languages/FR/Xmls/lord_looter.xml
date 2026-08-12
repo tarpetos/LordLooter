@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Français" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="Vous avez pillé l'équipement de {VICTIM_NAME}." />
+    <string id="lordlooter_morale_loss" text="Votre groupe est dégoûté par la profanation d'un cadavre de noble. Le moral a baissé." />
+    <string id="lordlooter_influence_loss" text="Vous avez perdu {INFLUENCE_AMOUNT} d'influence pour avoir pillé un noble." />
+    <string id="lord_looter_btn_execute" text="Exécuter et Piller" />
+    <string id="lord_looter_btn_execute_all" text="Tout Exécuter et Piller" />
+  </strings>
+</base>

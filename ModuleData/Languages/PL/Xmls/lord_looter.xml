@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Polski" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="Splądrowałeś wyposażenie {VICTIM_NAME}." />
+    <string id="lordlooter_morale_loss" text="Twój oddział jest zniesmaczony zbezczeszczeniem zwłok szlachcica. Morale spadło." />
+    <string id="lordlooter_influence_loss" text="Utracono {INFLUENCE_AMOUNT} wpływów za splądrowanie szlachcica." />
+    <string id="lord_looter_btn_execute" text="Stracenie i Grabież" />
+    <string id="lord_looter_btn_execute_all" text="Stracenie Wszystkich i Grabież" />
+  </strings>
+</base>

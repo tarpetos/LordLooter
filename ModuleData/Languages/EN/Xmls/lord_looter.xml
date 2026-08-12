@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="English" />
+  </tags>
+  <strings>
+    <string id="lordlooter_looted" text="You looted {VICTIM_NAME}'s equipment." />
+    <string id="lordlooter_morale_loss" text="Your party is disgusted by the desecration of a noble's corpse. Morale decreased." />
+    <string id="lordlooter_influence_loss" text="Lost {INFLUENCE_AMOUNT} influence for looting a noble." />
+    <string id="lord_looter_btn_execute" text="Execute & Loot Selected" />
+    <string id="lord_looter_btn_execute_all" text="Execute All & Loot" />
+  </strings>
+</base>
